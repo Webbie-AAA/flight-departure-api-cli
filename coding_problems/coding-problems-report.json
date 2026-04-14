@@ -1,0 +1,13 @@
+{
+    "created": 1767961687.535889,
+    "duration": 1.2946960926055908,
+    "exitcode": 1,
+    "root": "/home/runner/work/Coursework-Networking-Week-1/Coursework-Networking-Week-1/coding_problems",
+    "environment": {},
+    "summary": {
+        "passed": 160,
+        "failed": 147,
+        "total": 307,
+        "collected": 307
+    }
+}
